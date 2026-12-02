@@ -1,0 +1,19 @@
+:root{--bg:#fff;--fg:#17123a;--muted:#5b5780;--brand:#3d2ef5;--brand-fg:#fff;--soft:#efedff;--line:#e2dff5;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0c24;--fg:#f1efff;--muted:#b4afd9;--brand:#8d83ff;--brand-fg:#0f0c24;--soft:#1d1946;--line:#2c2760}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--brand);text-underline-offset:.15em}a:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:var(--brand-fg);padding:.5rem 1rem;z-index:9}.skip:focus{left:0}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;max-width:46rem;margin:0 auto;padding:1rem}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;color:var(--fg);text-decoration:none}.brand img{border-radius:9px}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1rem;flex:1}.top nav a{color:var(--fg);text-decoration:none;padding:.25rem 0;border-bottom:2px solid transparent}
+.top nav a[aria-current=page]{border-color:var(--brand);font-weight:700}.lang{font-size:.95rem}
+main{max-width:46rem;margin:0 auto;padding:1rem 1rem 3rem}
+h1{font-size:2rem;line-height:1.2;margin:1.2rem 0 .4rem}h2{font-size:1.3rem;margin:2rem 0 .5rem}h3{font-size:1.05rem;margin:1.2rem 0 .1rem}
+p,ul{margin:.6rem 0}.meta{color:var(--muted);font-size:.95rem}.lead{font-size:1.2rem}
+.summary{background:var(--soft);border-radius:18px;padding:.4rem 1.2rem 1rem;margin:1.2rem 0}.summary h2{margin-top:1rem}
+.button{display:inline-block;background:var(--brand);color:var(--brand-fg);padding:.8rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none}
+.cards{list-style:none;padding:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
+.cards li{background:var(--soft);border-radius:18px;padding:.2rem 1.1rem 1rem}.cards h2{margin:.9rem 0 .2rem}
+.links{padding-left:1.2rem}details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.5rem 0 .2rem}
+.foot{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 2.5rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
